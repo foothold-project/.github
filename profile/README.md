@@ -25,7 +25,17 @@ Isaac Lab 에서 강화학습한 보행 정책 둘을 ONNX 계약으로 묶어 G
 | 기간 | 2026-08-07 저장소 시작 · 08-20 착수 · 09-30 MVP 중간 발표 · 12-10 최종 발표 |
 |---|---|
 | 학습 장비 | START 는 RTX 5080 두 대에서 3,072 환경씩 (6,144) · AME-2 는 Runpod RTX 4090 |
-| 팀장 | 오흥재. 과제 범위를 정하고 (08-19 팀 합의), 실기에 올릴 정책 정본을 골랐습니다 |
+
+<h3 align="center">팀</h3>
+
+| 이름 | 포지션 | 맡은 일 |
+|---|---|---|
+| 오흥재 (팀장) | Physical AI Robotics Lead | 팀 총괄 · START 보행 정책 학습 · 실기 Go2 X 통합 |
+| 임석헌 | Robot Learning Engineer | AME-2 사족보행 이식 · 험지 정책 학습 |
+| 오현민 | Robot Operations Engineer | 로봇 관제 · 연결 · 앱 시뮬 통합 시스템 개발 |
+| 이민우 | Autonomous Navigation Engineer | 라이다 기반 자율 주행 (Point-LIO · SLAM · Nav2 · A*) |
+
+팀 구성과 역할은 [팀 구성 문서](https://github.com/foothold-project/foothold-lab/blob/main/deliverables/final/team-roles.md) 에 있습니다.
 
 &nbsp;
 
