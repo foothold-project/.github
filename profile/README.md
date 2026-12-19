@@ -1,51 +1,67 @@
 <!--
 분류: 조직 프로필 README (github.com/foothold-project 첫 화면)
-작성: Claude 작업자 (오흥재 지시, task_5ca367ec6f20) · 2026-12-19 20:4x
-근거: 팀장 12/19 지시 (저장소 역할 · 링크) · 최종 발표 덱 (12/10) · foothold-go2 README
-요지: 시뮬에서 학습한 험지 보행 정책을 실기 Go2 X 와 관제 앱까지 이은 FOOTHOLD 의 저장소 지도
-상태: 초안
+작성: Claude 작업자 (오흥재 지시, task_5ca367ec6f20) · 2026-12-19 21:2x (팀장 21:10 검토 반영)
+근거: 최종 발표 덱 (12/10) 「사족보행 미경험 험지 임무 관제 플랫폼」 쪽 · 시뮬 걸음과 현장 걸음 쪽 · foothold-go2 README
+요지: 시뮬에서 학습한 험지 보행 정책을 실기 Go2 X 와 관제 앱까지 이은 FOOTHOLD 의 첫 화면
+상태: 2 판
 -->
 
-## FOOTHOLD
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/foothold-project/foothold-brand/main/assets/logo/v1/foothold-lockup-primary-dark.svg">
+    <img src="https://raw.githubusercontent.com/foothold-project/foothold-brand/main/assets/logo/v1/foothold-lockup-primary-light.svg" width="360" alt="FOOTHOLD">
+  </picture>
+</p>
 
-**처음 보는 험지를 걷는 사족보행 로봇과, 그 로봇에게 임무를 맡기는 관제 플랫폼**
+<h3 align="center">처음 보는 험지를 걷는 사족보행 로봇, 그리고 그 로봇에게 임무를 맡기는 관제 플랫폼</h3>
 
-Isaac Lab 에서 강화학습한 보행 정책을 ONNX 계약으로 묶어 실기 Unitree Go2 X 의 Jetson 에 올리고, 웹 관제 앱에서 조종 · 임무 · 음성 명령으로 부립니다. 인공지능사관학교 7 기 실증 02 팀의 결과물이며, 2026-12-10 최종 발표에서 정보통신산업진흥원장상 (우수상) 을 받았습니다.
+<p align="center">
+  <a href="https://app.foothold-project.dev"><b>라이브 앱</b></a> ·
+  <a href="https://foothold-project.vercel.app"><b>연구 기록</b></a> ·
+  <a href="https://foothold-project.vercel.app/deliverables.html"><b>산출물</b></a>
+</p>
 
-[라이브 앱](https://app.foothold-project.dev) · [연구 기록](https://foothold-project.vercel.app) · [GitHub](https://github.com/foothold-project)
+<p align="center">
+  <img src="assets/hero3.gif" width="720" alt="왼쪽부터: 처음 Jetson 에 올렸을 때 관절이 튀는 실기 Go2 X, 실행 박자를 고친 뒤 같은 정책으로 걷는 실기, 실기 관절 기록을 시뮬에서 재현한 장면">
+</p>
 
-<img src="media/real-before-after.gif" width="560" alt="실기 Go2 X. 왼쪽은 처음 올렸을 때 관절이 튀는 모습, 오른쪽은 실행 박자를 고친 뒤 걷는 모습">
+<p align="center"><sub>실기 Go2 X 에 올린 START 정책. 처음에는 제어 지연으로 관절이 튀었고 (왼쪽), 실행 박자를 고친 뒤 같은 정책으로 걸었습니다 (가운데). 실기 관절 기록을 시뮬에서 그대로 재생하면 걸음 통계가 거의 같습니다 (오른쪽).</sub></p>
 
-```mermaid
-flowchart LR
-  L["foothold-lab<br/>학습 · 실험<br/>START · AME-2 정책"] --> G["foothold-go2<br/>실기 이식 계약<br/>ONNX 정책 묶음"]
-  G --> A["foothold-app<br/>관제 웹 · 8830 서버<br/>Jetson 에이전트"]
-  A --> R["실기 Go2 X"]
-  L -. "공개 기록" .-> S["foothold-site"]
-  B["foothold-brand<br/>디자인"] -.-> A
-```
+Isaac Lab 에서 강화학습한 보행 정책 (START m20500 · AME-2 m30001) 을 ONNX 계약으로 묶어 Go2 X 안의 Jetson 에 올렸고, 웹 관제 앱으로 조종 · 임무 · 음성 명령을 내립니다. 시뮬 로봇 16 대는 같은 정책으로 약 120 시간 이 플랫폼에서 운용했습니다. 인공지능사관학교 7 기 실증 02 팀의 결과물이며, 2026-12-10 최종 발표에서 정보통신산업진흥원장상 (우수상) 을 받았습니다.
 
-### 왜 저장소를 나눴나
+&nbsp;
 
-- 학습 코드는 하루에도 여러 번 바뀌고, 성적은 시뮬 평가로 잽니다.
-- 실기에 올리는 정책은 팀장이 고른 정본만 들어가고, 출력 대조와 sha256 으로 확인합니다.
-- 관제 서비스는 발표 판 태그로 고정해 내보내고, 화면과 실기 연결로 시험합니다.
+<h3 align="center">하나의 앱에 담은 관제 플랫폼</h3>
 
-### 저장소
+<table>
+  <tr>
+    <td width="25%" valign="top"><img src="assets/app-1-control.gif" alt="관제 화면"><br><b>관제</b><br><sub>여러 로봇을 한 화면에서 봅니다</sub></td>
+    <td width="25%" valign="top"><img src="assets/app-2-robot.gif" alt="로봇 탭"><br><b>로봇 탭</b><br><sub>로봇이 보는 것과 실제 걸음을 3D 그대로</sub></td>
+    <td width="25%" valign="top"><img src="assets/app-3-mission3d.gif" alt="임무 3D 단계"><br><b>임무 3D 단계</b><br><sub>임무를 단계마다 3D 로 확인합니다</sub></td>
+    <td width="25%" valign="top"><img src="assets/app-4-day24.gif" alt="24 시간 배정"><br><b>24 시간 배정</b><br><sub>하루 일정을 로봇마다 나눠 맡깁니다</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="assets/app-5-rehearsal.gif" alt="예행 모의 주행"><br><b>예행 모의 주행</b><br><sub>맡기기 전에 하루를 미리 돌려 봅니다</sub></td>
+    <td valign="top"><img src="assets/app-6-report.gif" alt="보고서 비교"><br><b>보고서 비교</b><br><sub>예상과 실제가 다른 곳을 짚어 줍니다</sub></td>
+    <td valign="top"><img src="assets/app-7-record.gif" alt="기록 다시 보기"><br><b>기록 다시 보기</b><br><sub>넘어진 순간을 시뮬과 3D 관절로 다시 봅니다</sub></td>
+    <td valign="top"><img src="assets/app-8-scan.gif" alt="지도 스캔"><br><b>지도 스캔</b><br><sub>현장 지도와 실측 지도를 한곳에서</sub></td>
+  </tr>
+</table>
 
-| 저장소 | 맡은 일 | 먼저 볼 것 |
-|---|---|---|
-| [**foothold-go2**](https://github.com/foothold-project/foothold-go2) | 실기 이식 계약과 정책 묶음. START m20500 · AME-2 m30001 을 Go2 X 에 올린 과정 | 기술 여정 · 실기와 시뮬 걸음 대조 |
-| [foothold-lab](https://github.com/foothold-project/foothold-lab) | 학습 · 실험 연구 허브. 실험 카드 (EX-41 · EX-42) 와 계보 문서 | 재현 명령 · 실험 카드 |
-| [foothold-app](https://github.com/foothold-project/foothold-app) | 관제 웹 · 8830 서버 · Jetson 에이전트. 모드 Classic · Sports · START · AME-2 | 구조 그림 · 발표 판 태그 `demo-1210-*` |
-| [foothold-site](https://github.com/foothold-project/foothold-site) | 공개 연구 기록 사이트 (lab 에서 만들어 옮김) | [산출물](https://foothold-project.vercel.app/deliverables.html) |
-| [foothold-brand](https://github.com/foothold-project/foothold-brand) | 로고 · 색 · 글꼴 | |
+&nbsp;
 
-### 숫자 몇 개
+<h3 align="center">저장소</h3>
 
-| 무엇 | 값 |
+<p align="center">
+  <img src="assets/repos.png" width="820" alt="foothold-lab 이 학습한 저장본을 foothold-go2 가 ONNX 묶음으로 만들고, foothold-app 이 그것으로 실기 Go2 X 를 움직인다. foothold-site 는 공개 기록, foothold-brand 는 디자인">
+</p>
+
+학습 코드는 하루에도 여러 번 바뀌고 시뮬 평가로 잽니다. 실기에 올리는 정책은 정본만 들어가고 출력 대조와 sha256 으로 확인합니다. 관제 서비스는 발표 판 태그로 고정하고 화면과 실기 연결로 시험합니다. 그래서 셋을 다른 저장소에 두었습니다.
+
+| 저장소 | 하는 일 |
 |---|---|
-| START (명령대로 걷기) | 13 가지 명령 × 지도 셋 시험에서 64 대 중 최소 63 대가 끝까지 섬 · 실기 Go2 X 보행 검증 |
-| AME-2 (지형을 보고 넘기) | 12 가지 지형 × 10 단계 목표 도달 90.00 % (시뮬) |
-| 출발점 대비 | 학습 밖 여덟 지형에서 NVIDIA rsl_rl 정책 43.9 % → 우리 MVP 88.5 % |
-| 운용 시험 | 시뮬 로봇 16 대를 약 120 시간 관제 플랫폼으로 운용 |
+| [**foothold-go2**](https://github.com/foothold-project/foothold-go2) | 실기 Go2 X 이식. 정책을 ONNX 계약으로 묶고 시뮬과 실기 걸음을 대조합니다. START 와 다르게 기본 명령 13 가지를 지도 세 가지 모두에서 되게 학습한 과정과 판단이 여기 있습니다 |
+| [foothold-lab](https://github.com/foothold-project/foothold-lab) | 학습 · 실험 허브. rsl_rl 출발점부터 EX-40~42, AME-2, HiPAN 까지 실험 카드와 계보 문서 |
+| [foothold-app](https://github.com/foothold-project/foothold-app) | 관제 웹 · 관제 서버 · Jetson 에이전트. 모드 Classic · Sports · START · AME-2 |
+| [foothold-site](https://github.com/foothold-project/foothold-site) | 공개 연구 기록 사이트 |
+| [foothold-brand](https://github.com/foothold-project/foothold-brand) | 로고 · 색 · 글꼴 |
