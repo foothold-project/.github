@@ -1,11 +1,3 @@
-<!--
-분류: 조직 프로필 README (github.com/foothold-project 첫 화면)
-작성: Claude 작업자 (오흥재 지시, task_5ca367ec6f20) · 2026-12-19 21:2x (팀장 21:10 검토 반영)
-근거: 최종 발표 덱 (12/10) 「사족보행 미경험 험지 임무 관제 플랫폼」 쪽 · 시뮬 걸음과 현장 걸음 쪽 · foothold-go2 README
-요지: 시뮬에서 학습한 험지 보행 정책을 실기 Go2 X 와 관제 앱까지 이은 FOOTHOLD 의 첫 화면
-상태: 3 판 (팀장 21:36 2 차 검토 반영)
--->
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/foothold-project/foothold-brand/main/assets/logo/v1/foothold-lockup-primary-dark.svg">
