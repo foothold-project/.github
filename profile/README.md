@@ -70,7 +70,7 @@ Isaac Lab 에서 강화학습한 보행 정책 둘을 ONNX 계약으로 묶어 G
 
 | 저장소 | 하는 일 |
 |---|---|
-| [**foothold-go2**](https://github.com/foothold-project/foothold-go2) | 실기 Go2 X 이식. 정책을 ONNX 계약으로 묶고 시뮬과 실기 걸음을 대조합니다. START 와 다르게 기본 명령 13 가지를 지도 세 가지 모두에서 되게 학습한 과정과 판단이 여기 있습니다 |
+| [**foothold-go2**](https://github.com/foothold-project/foothold-go2) | 실기 Go2 X 이식. 정책을 ONNX 계약으로 묶고 시뮬과 실기 걸음을 대조합니다. START 논문과 달리 기본 명령 13 가지를 지도 세 가지 모두에서 되게 학습한 과정과 판단이 여기 있습니다 |
 | [foothold-lab](https://github.com/foothold-project/foothold-lab) | 학습 · 실험 허브. rsl_rl 출발점부터 EX-40~42, AME-2, HiPAN 까지 실험 카드와 계보 문서 |
 | [foothold-app](https://github.com/foothold-project/foothold-app) | 관제 웹 · 관제 서버 · Jetson 에이전트. 모드 Classic · Sports · START · AME-2 |
 | [foothold-site](https://github.com/foothold-project/foothold-site) | 공개 연구 기록 사이트 |
