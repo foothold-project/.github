@@ -7,6 +7,8 @@
 
 <h3 align="center">처음 보는 험지를 걷는 사족보행 로봇, 그리고 그 로봇에게 임무를 맡기는 관제 플랫폼</h3>
 
+<p align="center"><b>한국어</b> · <a href="README.en.md">English</a></p>
+
 <p align="center">
   <a href="https://app.foothold-project.dev"><b>라이브 앱</b></a> ·
   <a href="https://foothold-project.vercel.app"><b>연구 기록</b></a> ·
