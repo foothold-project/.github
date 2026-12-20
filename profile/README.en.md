@@ -22,11 +22,11 @@
 
 <p align="center"><sub>The START policy on a real Go2 X. At first control latency made the joints jerk; after fixing the execution timing the same policy walked. The right two panels are the 11/23 real joint log (2.0 to 12.0 s) and that log replayed in simulation, time-aligned.</sub></p>
 
-We trained two locomotion policies with reinforcement learning in Isaac Lab, packed them as ONNX contracts, and put them on the Jetson inside a Go2 X. A web control app drives the robot, assigns missions and takes voice commands. START m20900 walked on the real robot. For AME-2, teacher m30001 walks in simulation, and the student m20000 distilled from it, plus its mapper, ran depth processing on the Jetson. We did not get to the START-to-AME-2 handover or real-robot walking tests. Sixteen simulated robots ran on the same policies on this platform for about 120 hours. This is the work of demonstration team 02 of AI Academy cohort 7, and it received the Excellence Award (President of NIPA) at the final presentation on 2026-12-10.
+We trained two locomotion policies with reinforcement learning in Isaac Lab, packed them as ONNX contracts, and put them on the Jetson inside a Go2 X. A web control app drives the robot, assigns missions and takes voice commands. START m20900 walked on the real robot. For AME-2, teacher m30001 walks in simulation, and the student m20000 distilled from it, plus its mapper, ran depth processing on the Jetson. We did not get to the START-to-AME-2 handover or real-robot walking tests. From 12/03 06:21 to 12/08 09:52 (about 120 hours of wall-clock time), 16 simulated robots took 2,237 missions from the platform's schedule and completed 1,525. This is the work of demonstration team 02 of AI Academy cohort 7, and it received the Excellence Award (President of NIPA) at the final presentation on 2026-12-10.
 
 | Timeline | Repository started 2026-08-07 · work began 08-20 · MVP midterm 09-30 · final presentation 12-10 |
 |---|---|
-| Training hardware | START on two RTX 5080 cards with 3,072 envs each (6,144) · AME-2 on a Runpod RTX 4090 |
+| Training hardware | START on one RTX 5080 with 3,072 envs, two cards with 3,072 each (6,144) from EX-42 E0 on 11/11 · AME-2 on a Runpod RTX 4090 |
 
 <h3 align="center">Team</h3>
 
