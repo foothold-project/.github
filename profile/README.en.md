@@ -32,10 +32,10 @@ We trained two locomotion policies with reinforcement learning in Isaac Lab, pac
 
 | Name | Position | Work |
 |---|---|---|
-| 오흥재 (lead) | Physical AI Robotics Lead | Team lead · START locomotion training · real Go2 X integration |
-| 임석헌 | Robot Learning Engineer | AME-2 quadruped port · rough-terrain policy training |
-| 오현민 | Robot Operations Engineer | Robot control, connectivity, and the app/simulation integration |
-| 이민우 | Autonomous Navigation Engineer | LiDAR-based autonomous navigation (Point-LIO · SLAM · Nav2 · A*) |
+| Oh Heungjae (오흥재), lead | Physical AI Robotics Lead | Team lead · START locomotion training · real Go2 X integration |
+| Lim Seokheon (임석헌) | Robot Learning Engineer | AME-2 quadruped port · rough-terrain policy training |
+| Oh Hyeonmin (오현민) | Robot Operations Engineer | Robot control, connectivity, and the app/simulation integration |
+| Lee Minwoo (이민우) | Autonomous Navigation Engineer | LiDAR-based autonomous navigation (Point-LIO · SLAM · Nav2 · A*) |
 
 Team structure and roles are in the [team document](https://github.com/foothold-project/foothold-lab/blob/main/deliverables/final/team-roles.md) (Korean).
 
