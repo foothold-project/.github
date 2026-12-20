@@ -7,6 +7,8 @@
 
 <h3 align="center">처음 보는 험지를 걷는 사족보행 로봇, 그리고 그 로봇에게 임무를 맡기는 관제 플랫폼</h3>
 
+<p align="center"><b>한국어</b> · <a href="README.en.md">English</a></p>
+
 <p align="center">
   <a href="https://app.foothold-project.dev"><b>라이브 앱</b></a> ·
   <a href="https://foothold-project.vercel.app"><b>연구 기록</b></a> ·
@@ -20,11 +22,11 @@
 
 <p align="center"><sub>실기 Go2 X 에 올린 START 정책. 처음에는 제어 지연으로 관절이 튀었고, 실행 박자를 고친 뒤 같은 정책으로 걸었습니다. 오른쪽 두 칸은 11/23 실기 관절 기록 (2.0 ~ 12.0 초) 과 그 기록을 시뮬에서 재생한 것으로, 같은 시각에 맞춰 돌아갑니다.</sub></p>
 
-Isaac Lab 에서 강화학습한 보행 정책 둘을 ONNX 계약으로 묶어 Go2 X 안의 Jetson 에 올렸고, 웹 관제 앱으로 조종 · 임무 · 음성 명령을 내립니다. START m20900 은 실기에서 걸었습니다. AME-2 는 teacher m30001 이 시뮬에서 걷고, 그 teacher 로 증류한 student m20000 과 mapper 를 Jetson 에 올려 깊이 처리를 돌렸습니다. START 에서 AME-2 로 넘어가는 연결과 실기 보행 검증은 하지 못했습니다. 시뮬 로봇 16 대는 같은 정책으로 약 120 시간 이 플랫폼에서 운용했습니다. 인공지능사관학교 7 기 실증 02 팀의 결과물이며, 2026-12-10 최종 발표에서 정보통신산업진흥원장상 (우수상) 을 받았습니다.
+Isaac Lab 에서 강화학습한 보행 정책 둘을 ONNX 계약으로 묶어 Go2 X 안의 Jetson 에 올렸고, 웹 관제 앱으로 조종 · 임무 · 음성 명령을 내립니다. START m20900 은 실기에서 걸었습니다. AME-2 는 teacher m30001 이 시뮬에서 걷고, 그 teacher 로 증류한 student m20000 과 mapper 를 Jetson 에 올려 깊이 처리를 돌렸습니다. START 에서 AME-2 로 넘어가는 연결과 실기 보행 검증은 하지 못했습니다. 12/03 06:21 ~ 12/08 09:52 (벽시계 약 120 시간) 에는 시뮬 로봇 16 대가 이 플랫폼의 일정으로 임무 2,237 개를 받아 1,525 개를 끝냈습니다. 인공지능사관학교 7 기 실증 02 팀의 결과물이며, 2026-12-10 최종 발표에서 정보통신산업진흥원장상 (우수상) 을 받았습니다.
 
 | 기간 | 2026-08-07 저장소 시작 · 08-20 착수 · 09-30 MVP 중간 발표 · 12-10 최종 발표 |
 |---|---|
-| 학습 장비 | START 는 RTX 5080 두 대에서 3,072 환경씩 (6,144) · AME-2 는 Runpod RTX 4090 |
+| 학습 장비 | START 는 RTX 5080 한 대 3,072 환경, EX-42 E0 (11/11) 부터 두 대 3,072 환경씩 (6,144) · AME-2 는 Runpod RTX 4090 |
 
 <h3 align="center">팀</h3>
 
@@ -68,7 +70,7 @@ Isaac Lab 에서 강화학습한 보행 정책 둘을 ONNX 계약으로 묶어 G
 
 | 저장소 | 하는 일 |
 |---|---|
-| [**foothold-go2**](https://github.com/foothold-project/foothold-go2) | 실기 Go2 X 이식. 정책을 ONNX 계약으로 묶고 시뮬과 실기 걸음을 대조합니다. START 와 다르게 기본 명령 13 가지를 지도 세 가지 모두에서 되게 학습한 과정과 판단이 여기 있습니다 |
+| [**foothold-go2**](https://github.com/foothold-project/foothold-go2) | 실기 Go2 X 이식. 정책을 ONNX 계약으로 묶고 시뮬과 실기 걸음을 대조합니다. START 논문과 달리 기본 명령 13 가지를 지도 세 가지 모두에서 되게 학습한 과정과 판단이 여기 있습니다 |
 | [foothold-lab](https://github.com/foothold-project/foothold-lab) | 학습 · 실험 허브. rsl_rl 출발점부터 EX-40~42, AME-2, HiPAN 까지 실험 카드와 계보 문서 |
 | [foothold-app](https://github.com/foothold-project/foothold-app) | 관제 웹 · 관제 서버 · Jetson 에이전트. 모드 Classic · Sports · START · AME-2 |
 | [foothold-site](https://github.com/foothold-project/foothold-site) | 공개 연구 기록 사이트 |
