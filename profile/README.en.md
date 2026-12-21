@@ -10,7 +10,13 @@
 <p align="center"><a href="README.md">한국어</a> · <b>English</b></p>
 
 <p align="center">
-  <a href="https://app.foothold-project.dev"><b>Live app</b></a> ·
+  <b>Hiring demo</b> (no account needed · simulated robots) ·
+  <a href="https://demo.foothold-project.dev"><b>Try it</b></a> ·
+  <a href="https://foothold-project.vercel.app/hiring-demo#/video"><b>Watch the recordings</b></a> (Korean)
+</p>
+
+<p align="center">
+  <a href="https://app.foothold-project.dev"><b>Operations app</b></a> (login required) ·
   <a href="https://foothold-project.vercel.app"><b>Research log</b></a> ·
   <a href="https://foothold-project.vercel.app/deliverables.html"><b>Deliverables</b></a> ·
   <a href="https://github.com/foothold-project/foothold-go2/releases/tag/policies-1210"><b>Policy files</b></a>
